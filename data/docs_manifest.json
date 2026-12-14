@@ -1,0 +1,10 @@
+[
+  {"doc_id": "ata2015",         "file": "ata2015_guidelines.pdf",       "title": "2015 ATA Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer (Haugen et al.)", "year": 2015, "doc_type": "guideline"},
+  {"doc_id": "ata2025",         "file": "ata2025_guidelines.pdf",       "title": "2025 ATA Management Guidelines for Adult Patients with Differentiated Thyroid Cancer (Ringel et al.)", "year": 2025, "doc_type": "guideline"},
+  {"doc_id": "ata2025_summary", "file": "ata2025_exec_summary.pdf",     "title": "2025 ATA Guidelines Executive Summary", "year": 2025, "doc_type": "guideline_summary"},
+  {"doc_id": "pdq_hcp",         "file": "pdq_thyroid_clinician.pdf",    "title": "NCI PDQ Thyroid Cancer Treatment (Health Professional)", "year": 2025, "doc_type": "pdq"},
+  {"doc_id": "pdq_patient",     "file": "pdq_thyroid_patient.pdf",      "title": "NCI PDQ Thyroid Cancer Treatment (Patient)", "year": 2025, "doc_type": "pdq"},
+  {"doc_id": "review1", "file": "review1.pdf", "title": "Thyroid Cancer: Pathogenesis, Clinicopathology, Diagnosis, and Management (Li et al., MedComm)", "year": 2025, "doc_type": "review"},
+  {"doc_id": "review2", "file": "review2.pdf", "title": "The Current Understanding of the Molecular Pathogenesis of Papillary Thyroid Cancer (Carnazza et al., Int J Mol Sci)", "year": 2025, "doc_type": "review"},
+  {"doc_id": "review3", "file": "review3.pdf", "title": "Conservative Management of Low-Risk Papillary Thyroid Carcinoma: A Review of the Active Surveillance Experience (Smulever & Pitoia, Thyroid Research)", "year": 2023, "doc_type": "review"}
+]

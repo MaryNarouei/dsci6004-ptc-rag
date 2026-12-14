@@ -1,0 +1,10 @@
+pymupdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+transformers>=4.40
+accelerate
+bitsandbytes
+huggingface_hub
+pandas
+matplotlib
